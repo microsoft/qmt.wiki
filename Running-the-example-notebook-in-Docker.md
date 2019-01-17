@@ -13,3 +13,4 @@
 8. If you exit your container, you can get back into it with `docker start -i qmt`. You can then follow steps 5-7 to launch a notebook again
 9. If you need to make a file available to the host OS, you can save it to `/app/shared` within the container (say  from your notebook), and then it'll be available in the folder that you created in step 4
 10. If you need to pull a newer version the QMT docker image, you'll need to first delete the old container. Run `docker rm qmt`, then pull updates with `docker pull johnkgamble/qmt_base`, then recreate your container (step 4)
+11. If you want to run your own notebook, navigate to `/app/shared` within your container (i.e. run `cd /app/shared` instead of the command in step 5), and then run step 6. You should now be able to create a notebook with the web UI, and it should be automatically saved to your host OS at the folder you created in step 4
