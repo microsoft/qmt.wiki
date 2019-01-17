@@ -10,5 +10,6 @@
         http://([some hash] or 127.0.0.1):8888/?token=[token]
 ```
 7. Open a browser on your host OS, and navigate to `http://localhost:8888/?token=[token]`. Now click on `simple_wire.ipynb` and follow the instructions in that notebook
-8. If you exit your container, you can get back into it with `docker start -i qmt`. You can then follow the previous steps to launch a notebook again
+8. If you exit your container, you can get back into it with `docker start -i qmt`. You can then follow steps 5-7 to launch a notebook again
 9. If you need to make a file available to the host OS, you can save it to `/app/shared` within the container (say  from your notebook), and then it'll be available in the folder that you created in step 4
+10. If you need to pull a newer version the QMT docker image, you'll need to first delete the old container. Run `docker rm qmt`, then pull updates with `docker pull johnkgamble/qmt_base`, then recreate your container (step 4)
