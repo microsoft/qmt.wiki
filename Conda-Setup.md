@@ -24,4 +24,6 @@ The final step is to make QMT itself available to conda. Run
 
     conda develop -n py36 [path to QMT]
 
-And you should have a working QMT environment!
+And you should have a working QMT environment! The last thing to do is to set up pre-commit hooks so that your code is automatically formatted with [black](https://github.com/ambv/black) upon commit
+
+    pre-commit install
