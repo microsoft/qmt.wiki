@@ -14,11 +14,11 @@ This creates an environment named py36. You can now activate that environment wi
 
 Before we can start using the environment, we need to make freecad available to python. You can find the path to freecad by running
 
-    find [path to conda]/pkgs/ -maxdepth 1 -type d -name "freecad*"
+    find $HOME/miniconda3/pkgs/ -maxdepth 1 -type d -name "freecad*"
 
 Append /lib to the output from that command and echo it to our environment's site-packages:
 
-    echo "[output from previous command]/lib" > [path to conda]/envs/py36/lib/python3.6/site-packages/freecad.pth
+    echo "[output from previous command]/lib" > ~/miniconda3/envs/py36/lib/python3.6/site-packages/freecad.pth
 
 The final step is to make QMT itself available to conda. Run
 
