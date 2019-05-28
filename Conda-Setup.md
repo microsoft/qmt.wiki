@@ -18,7 +18,7 @@ Append /lib to the output from that command and echo it to our environment's sit
 
 The final step is to make QMT itself available to conda. Run
 
-    conda develop -n py37 [path to QMT]
+    conda develop [path to QMT]
 
 And you should have a working QMT environment! The last thing to do is to set up pre-commit hooks so that your code is automatically formatted with [black](https://github.com/ambv/black) upon commit
 
