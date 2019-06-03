@@ -4,9 +4,9 @@ First download and install [Anaconda/Miniconda](https://www.anaconda.com/distrib
 
     conda env create -f ./deployment/environment_full_linux.yml
 
-This creates an environment named py37. You can now activate that environment with
+This creates an environment named py36. You can now activate that environment with
 
-    conda activate py37
+    conda activate py36
 
 Before we can start using the environment, we need to make freecad available to python. You can find the path to freecad by running
 
@@ -14,7 +14,7 @@ Before we can start using the environment, we need to make freecad available to 
 
 Append /lib to the output from that command and echo it to our environment's site-packages:
 
-    echo "[output from previous command]/lib" > ~/miniconda3/envs/py37/lib/python3.7/site-packages/freecad.pth
+    echo "[output from previous command]/lib" > ~/miniconda3/envs/py36/lib/python3.6/site-packages/freecad.pth
 
 The final step is to make QMT itself available to conda. Run
 
